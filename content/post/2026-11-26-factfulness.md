@@ -10,7 +10,7 @@ Some years ago, I read "Factfulness" by Dr. Hans Rosling. The premise of the boo
 
 that is, when asked to estimate a value for a range of statistics that describe human wellbeing, most people guess both inaccurately and pessimistically.
 
-I have a lot of respect for the author who was, amongst other things, a great humanitarian and an excellent science communicator. I enjoyed the book and learned a lot from it. However, I've always felt that one thing is largely absent from 'Factfulness' - ecology. Are things are "better than you think" if you're a species other than human?
+I have a lot of respect for the author who was, amongst other things, a great humanitarian and an excellent science communicator. I enjoyed the book and learned a lot from it. However, I've always felt that one thing is largely absent from 'Factfulness' - ecology. Are things are "better than you think" for species other than humans?
 
 <!--more -->
 
