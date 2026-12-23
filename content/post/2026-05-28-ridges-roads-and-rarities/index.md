@@ -8,9 +8,7 @@ Trails have followed ridge tops in and around the Sydney basin for millennia. Wh
 
 A little to the east of my bushland suburb, somewhat less steep-sided ridges have become major roads which service the population of Sydney's Northern Beaches.
 
-<div align="center">
-  <img src="/images/mona_vale.png">
-</div>
+{{< figure src="images/mona_vale.png" >}}
 
 Great for humans - but what if there were a rare plant that grew only along those specific ridges? There is and it's called Caley's Grevillea.
 

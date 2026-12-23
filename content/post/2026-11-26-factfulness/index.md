@@ -4,9 +4,7 @@ draft = false
 title = "What's missing from Factfulness"
 +++
 
-<div align="center">
-  <img src="/images/factfulness.jpg" />
-</div>
+{{< figure src="images/factfulness.jpg" >}}
 
 Some years ago, I read "Factfulness" by Dr. Hans Rosling. The premise of the book is in the subtitle:
 

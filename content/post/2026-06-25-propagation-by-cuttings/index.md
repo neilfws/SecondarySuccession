@@ -6,9 +6,7 @@ title = 'On The Propagation Of Native Plants From Cuttings'
 
 Near the top of my street, growing out of a small termite mound, is a spectacular specimen of _Hardenbergia violacea_.
 
-<div align="center">
-  <img src="/images/hardenbergia01.jpg">
-</div>
+{{< figure src="images/hardenbergia01.jpg" >}}
 
 That'd look great in my backyard, I thought, I wonder - would it grow from cuttings? (Spoilers: yes). Here then, is the little that I have learned about how to propagate natives from cuttings, offered in the hope that it might help someone else.
 
@@ -41,9 +39,7 @@ Humidity provides moisture for growing roots and reduces evapotranspiration thro
 
 I've tried clear plastic bags held over pots using an elastic band and "mini-greenhouse" propagation trays with vented lids. Both have yielded some good results. My current favoured setup uses a free-standing mini-greenhouse with an automated misting system. This seems to provide adequate humidity and air circulation, plus of course warmth during the colder months.
 
-<div align="center">
-  <img src="/images/greenhouses.jpg">
-</div>
+{{< figure src="images/greenhouses.jpg" >}}
 
 
 ### The medium matters

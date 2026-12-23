@@ -8,9 +8,7 @@ tags = ['weeds', 'invasive species', 'revegetation']
 
 I guess we'd better start somewhere - so why not start with [_Ageratina adenophora_](https://weeds.dpi.nsw.gov.au/Weed/CroftonWeed) - commonly known in Australia as Crofton weed.
 
-<div align="center">
-  <img src="/images/crofton.jpg" width="756" />
-</div>
+{{< figure src="images/crofton.jpg" >}}
 
 To be clear, the genteel English definition of "weed" as "a plant growing in the wrong place" does not apply in the Australian native garden. I use "weed" as shorthand for "environmental weed" - introduced/exotic/non-native and potentially invasive and damaging to ecosystems. To be terminated where possible, as the movie quote goes, with extreme prejudice.
 
@@ -34,7 +32,7 @@ I don't beat myself up about it. Every little helps. Every flower removed is one
 
 Every weed that doesn't grow is space and nutrients for something else. Take this patch of [_Veronica plebeia_](https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2911551) (Australian speedwell), for example:
 
-![Veronica plebeia](/images/speedwell.jpg)
+{{< figure src="images/speedwell.jpg" >}}
 
 When I first started working on this site, the vegetation was probably around half of its current area and close to 50:50 speedwell:grass. Just pulling out a few blades of grass each time I pass the area, perhaps once a day, has encouraged the growth of the speedwell to the point that it now out-competes the grass. As a side note this area is rarely watered, yet the speedwell thrives. Endemic plants: truly "the right plant in the right place".
 
@@ -50,13 +48,13 @@ For many years I thought that the sum total of native species in my backyard was
 
 On closer inspection however, there were _endemic_ (that is, local to the area) species just waiting for a chance. Hidden in the tangled stems of an unidentified exotic with pink flowers: [_Lomatia silaifolia_](https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2897191) (crinkly bush). 
 
-![crinkle bush](/images/crinkle_bush.jpg)
+{{< figure src="images/crinkle_bush.jpg" >}}
 
 Tangled in long grass and resembling several types of weed but in fact none of them: [_Commelina cyanea_](https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2907916) (scurvy weed). The aforementioned _Veronica plebeia_ crops up in various places. And down in the lawn at the bottom of the yard: [_Lobelia purpurascens_](https://bie.ala.org.au/species/https://id.biodiversity.org.au/node/apni/2887455) (whiteroot).
 
 All of these, once identified, can be encouraged and cultivated by removing their weedy competitors. Here, for example, is _Lobelia purpurascens_ working hard to fill the space where grass has been removed.
 
-![Lobelia purpurascens](/images/whiteroot.jpg)
+{{< figure src="images/whiteroot.jpg" >}}
 
 ### The boundary is finite, the responsibility is ours
 One morning a couple of years ago, I got chatting to a couple of bush regenerators working to remove weeds from the forest that lines a local street. "The good thing", one of them said, with sincere optimism, "is that once you get down there" - pointing into the bush - "the weeds disappear".
@@ -65,7 +63,7 @@ He was right - I regularly wander "down there" to inspect trail cameras - and it
 
 It's the same at the bottom of my yard, beyond which lies national park land.
 
-![Bush boundary](/images/boundary.jpg)
+{{< figure src="images/boundary.jpg" >}}
 
 Garden escapes: large Azalea bushes, _Senna pendula_ (did I mention that one is evil?), African asparagus, _Nandina domestica_ (heavenly bamboo - it really isn't) and the purple menace [_Jacaranda mimosifolia_](https://thetawnyfrogmouth.com.au/purple-makes-me-see-red/). Yet just beyond this strip: genuine Hawkesbury sandstone covered with trees: _Angophora_, _Eucalyptus_, _Acacia_; shrubs: _Banksia_, _Ceratopetalum gummiferum_ (NSW Christmas bush), _Hakea sp._; and groundcovers: _Lomandra longifolia_, _Dianella prunina_, to name just a few.
 
